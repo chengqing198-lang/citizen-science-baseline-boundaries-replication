@@ -1,0 +1,10 @@
+{
+  "total_cached_articles": 5732,
+  "status_breakdown": {
+    "reused_verified_cache": 1911,
+    "404_confirmed": 59,
+    "ok": 3762
+  },
+  "err_exhausted_count": 0,
+  "rate_limit_429_failures": 0
+}
