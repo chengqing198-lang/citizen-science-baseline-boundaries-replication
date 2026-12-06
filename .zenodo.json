@@ -1,0 +1,35 @@
+{
+  "title": "The Attention-Confounded Baseline: Global Boundaries and Attention-Aware Correction of Citizen-Science Biodiversity Monitoring in Protected Areas — replication package",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Reproducible analysis code, harmonized global 1,544-site protected-area catalog and raw extracted metrics (143 countries and territories across six continents), all 13 audited empirical summary tables (S1a-S6, including global spatial heatmap contrast Table S2b), verified 53-reference bibliography, and five 159.2 mm pure-vector figures (Figs. 1-5) for The Attention-Confounded Baseline.",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "citizen science",
+    "biodiversity monitoring",
+    "spatial bias correction",
+    "protected areas",
+    "GBIF",
+    "iNaturalist",
+    "conservation culturomics",
+    "IUCN threatened vertebrates",
+    "Wikipedia pageviews"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24891368",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}
