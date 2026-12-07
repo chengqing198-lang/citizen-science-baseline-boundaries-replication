@@ -12,3 +12,7 @@ All three visual variants (`A`, `B`, `C`) for `Fig1`–`Fig4` synthesize clean l
 - **Variant A (*Econometrics / MEE Minimalist*)**: Ultra-clean white canvas, slate/navy/burgundy two-tone encoding, crisp open/filled markers, dashed zero reference rules, frameless top-left legend.
 - **Variant B (*Nature Ecology & Evolution Editorial Precision*)**: Muted deep teal (`#1B6B63`), terracotta (`#C45A3B`), slate blue (`#3B6E9C`), and warm neutral gray (`#7A8694`), soft CI bands (`alpha=0.18`), direct inline labels, bold lowercase `a`, `b`, `c` tags in outer top-left margin.
 - **Variant C (*Global Ecology & Biogeography / WRR Classic*)**: Light-gray facet header strips (`#F3F4F6`, no heavy borders), dot-interval uncertainty & distribution markers, clean scientific units (`records km⁻²`, `S_obs / S_IUCN`), subtle horizontal reference rules.
+
+## Release v1.1.0 Typography & Order Alignment (2026-12-07)
+
+- Unified all 5 pure-vector 159.20 mm figures to embedded TrueType Times New Roman (`pdf.fonttype = 42`, zero raster bitmaps, `#2B3236` `0.75 pt` spines) and ordered sequentially to match *Record-density rankings miss four in five threatened vertebrate hotspots* (`EXHIBIT_REMAP.json`).

@@ -1,0 +1,70 @@
+{
+  "figures": [
+    {
+      "source": "../figures/Fig1.pdf",
+      "destination": "figures_ordered/Fig1.pdf",
+      "sha256": "0a0110ff51bcd8de333426f029e985830a18a7c09919fd9e5d75d358e05d0edc",
+      "bytes": 1463979
+    },
+    {
+      "source": "../figures/Fig1.png",
+      "destination": "figures_ordered/Fig1.png",
+      "sha256": "6680416a2015d20e27913a5cb61afb8929422fff95301bb599e4c2420a56403f",
+      "bytes": 1222466
+    },
+    {
+      "source": "../figures/Fig2.pdf",
+      "destination": "figures_ordered/Fig2.pdf",
+      "sha256": "fd4ea92108369d3c171f225bc8de5a69f0639f0a1076c15fbc1b0bb72eb0bd9c",
+      "bytes": 3445579
+    },
+    {
+      "source": "../figures/Fig2.png",
+      "destination": "figures_ordered/Fig2.png",
+      "sha256": "8c458a49f74596a3165a81124b41d6ad7d900b192479abd6d17cb2f50bdcb6eb",
+      "bytes": 2322665
+    },
+    {
+      "source": "../figures/Fig4.pdf",
+      "destination": "figures_ordered/Fig3.pdf",
+      "sha256": "e4a80c61b35e487453f2241c8d64e6e7800882152e9c79317a46c9cfb5150a33",
+      "bytes": 72942
+    },
+    {
+      "source": "../figures/Fig4.png",
+      "destination": "figures_ordered/Fig3.png",
+      "sha256": "8505b172c46cb9ee9bcf6be91da54d87e20845ecfc5da76249d57675be387be6",
+      "bytes": 601383
+    },
+    {
+      "source": "../figures/Fig3.pdf",
+      "destination": "figures_ordered/Fig4.pdf",
+      "sha256": "e4548f2add0d3bca2203a19e2fea935a63d899b2f7f969fafaa1f2482d5a4e1b",
+      "bytes": 68522
+    },
+    {
+      "source": "../figures/Fig3.png",
+      "destination": "figures_ordered/Fig4.png",
+      "sha256": "87f27f1c70a8c1c29e47f39dc880859f950adab76daeffd5dd632bb35c8efffa",
+      "bytes": 532634
+    },
+    {
+      "source": "../figures/Fig5.pdf",
+      "destination": "figures_ordered/Fig5.pdf",
+      "sha256": "01891dcc4eeb7e2ef986f7091ef0f74fdada75b587297eb793962c2972935c5c",
+      "bytes": 69362
+    },
+    {
+      "source": "../figures/Fig5.png",
+      "destination": "figures_ordered/Fig5.png",
+      "sha256": "fae835b82d4604841d36d2b328e7f5fb1dcfa6f7f7362130903c3e8cce88ebbb",
+      "bytes": 660184
+    }
+  ],
+  "table_numbers": [
+    1,
+    2,
+    3
+  ],
+  "references_sha256": "a7175c23eeab9d6f700466abd7d5748c05f0924d41c005062cb4b6742014a046"
+}
