@@ -1,13 +1,20 @@
 cff-version: 1.2.0
 message: "Please cite this software and the accompanying study when using the global six-continent citizen-science protected-area benchmark, AASBC validation code, or vector figures."
-title: "The Attention-Confounded Baseline: Global Boundaries and Attention-Aware Correction of Citizen-Science Biodiversity Monitoring in Protected Areas — replication package"
+title: "Record-density rankings miss four in five threatened vertebrate hotspots: replication package"
 type: software
 authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
     email: "wangchengzhi22@mails.ucas.ac.cn"
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/chengqing198-lang/citizen-science-baseline-boundaries-replication"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24897995"
+    description: "Software Concept DOI (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.24891367"
+    description: "Preprint Concept DOI (Zenodo)"

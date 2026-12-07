@@ -1,4 +1,4 @@
-"""Offline integrity verifier for The Attention-Confounded Baseline replication package."""
+"""Offline integrity verifier for Record-density rankings miss four in five threatened vertebrate hotspots replication package."""
 import csv
 import hashlib
 import json
